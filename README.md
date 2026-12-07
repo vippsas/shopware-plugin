@@ -1,6 +1,6 @@
 <!-- START_METADATA
 ---
-title: "Vipps/MobilePay for Shopware plugin"
+title: Payments for Shopware
 sidebar_position: 1
 description: Provide Vipps and MobilePay payments for Shopware.
 pagination_prev: null
@@ -8,7 +8,7 @@ section: Plugins
 ---
 END_METADATA -->
 
-# Vipps/MobilePay plugin for Shopware
+# Payments for Shopware
 
 ![Support and development by WEXO ](./docs/images/wexo.svg#gh-light-mode-only)![Support and development by WEXO](./docs/images/wexo_dark.svg#gh-dark-mode-only)
 
