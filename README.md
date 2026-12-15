@@ -68,7 +68,7 @@ When you enable this plugin, your customers will be able to choose Vipps or Mobi
 
 ## How to get started
 
-- Sign up to use [*Payment Integration*](https://vippsmobilepay.com/online/payment-integration).
+- Sign up to use [*Payment Integration*](https://vippsmobilepay.com/en-NO/business/payment-integration).
 - After 1–2 days, you will get an email with login details to the [business portal](https://portal.vippsmobilepay.com/), where you can get the API credentials.
 - Download and configure.
 
